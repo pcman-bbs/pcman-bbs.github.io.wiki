@@ -1,3 +1,5 @@
-# Home
+# PCMan BBS Wiki
 
-moved to https://github.com/pcman-bbs/pcman-windows/wiki
+* [Windows](https://github.com/pcman-bbs/pcman-windows/wiki)
+* Linux
+* FireFox
